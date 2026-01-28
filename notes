@@ -1,0 +1,2 @@
+npx create-expo-app@latest
+rm -rf .git i mobile before commit
